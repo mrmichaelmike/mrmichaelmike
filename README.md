@@ -1,9 +1,9 @@
 <p align=center> 
 _______________________________________</p>
 
-<img src=https://files.catbox.moe/x7832b.png> 
+<img height=200 width=600 src=https://files.catbox.moe/m0rb3x.jpg> 
 
-<p align=center> 𝚒 𝚝𝚘𝚕𝚍 𝚢𝚘𝚞 𝚒'𝚕𝚕 𝚋𝚎 𝚠𝚊𝚒𝚝𝚒𝚗𝚐 &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp <br> 𓏵 <br> &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp 𝚑𝚒𝚍𝚒𝚗𝚐 𝚏𝚛𝚘𝚖 𝚝𝚑𝚎 𝚛𝚊𝚒𝚗𝚏𝚊𝚕𝚕 </p>
+<p align=center> 𝚏𝚘𝚛𝚝𝚢 𝚍𝚊𝚢𝚜 𝚊𝚗𝚍 𝚏𝚘𝚛𝚝𝚢 𝚗𝚒𝚐𝚑𝚝𝚜<br>𝚒 𝚠𝚊𝚒𝚝𝚎𝚍 𝚏𝚘𝚛 𝚊 𝚐𝚒𝚛𝚕 𝚕𝚒𝚔𝚎 𝚢𝚘𝚞<br> 𝚝𝚘 𝚌𝚘𝚖𝚎 𝚊𝚗𝚍 𝚜𝚊𝚟𝚎 𝚖𝚢 𝚕𝚒𝚏𝚎<br>𓏵</p>
 
 <p align=center> 
 _______________________________________</p>
